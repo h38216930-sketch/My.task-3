@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التجارة الإلكترونية - حنين محمد الحلو</title>
+    <style>
+                * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.9;
+            margin: 0;
+            padding: 20px;
+            transition: background-color 0.4s;
+        }
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            background: #6a1b9a;
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+        header h1 { font-size: 26px; margin: 0 0 10px 0; line-height: 1.5; }
+        header p { margin: 5px 0; }
+        .buttons { text-align: center; margin: 20px 0; }
+        button {
+            background: #6a1b9a;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            margin: 5px;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover { background: #4a148c; }
+        #welcomeMsg {
+            display: none;
+            text-align: center;
+            background: #fce4ec;
+            color: #6a1b9a;
+            padding: 15px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 15px 0;
+        }
+        img {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            border-radius: 12px;
+        }
+        h2 {
+            color: #6a1b9a;
+            border-bottom: 3px solid #e1bee7;
+            padding-bottom: 8px;
+            margin-top: 30px;
+        }
+        h3 { color: #ad1457; }
+        .card {
+            background: #fafafa;
+            border: 1px solid #eee;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th { background: #6a1b9a; color: white; padding: 12px; }
+        td { padding: 10px; border: 1px solid #ddd; text-align: center; }
+        tr:nth-child(even) { background: #f9f0ff; }
+        ul { padding-right: 20px; }
+        a { color: #6a1b9a; }
+        footer { text-align: center; color: #888; margin-top: 30px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>التجارة الإلكترونية وكيفية عرض المنتجات واستقبال الطلبات في المتاجر الإلكترونية</h1>
+        <p><strong>الاسم:</strong> Haneen Mohamed Mohamed Elhelw</p>
+        <p><strong>الرقم الجامعي:</strong> 2503293</p>
+        <p><strong>المقرر:</strong> تطبيقات الإنترنت والمنصات الإلكترونية - Final Task</p>
+    </header>
+
+    <div class="buttons">
+        <button onclick="showWelcome()">اضغط هنا للترحيب 👋</button>
+        <button onclick="changeColor()">تغيير لون الخلفية 🎨</button>
+        <button onclick="toggleSection()">إظهار / إخفاء الجدول 👁️</button>
+    </div>
+
+    <div id="welcomeMsg"></div>
+
+    <img src="https://rabalon.com/wp-content/uploads/2021/07/e-commerce_online_shopping_rabalon-1024x683.jpg" alt="صورة تعبر عن متجر إلكتروني يعرض المنتجات على الإنترنت" width="700">
+
+    <h2>المقدمة</h2>
+    <p>شهد العالم في السنوات الأخيرة تطوراً كبيراً في مجال تكنولوجيا المعلومات والاتصالات، وأصبح الإنترنت من أهم الوسائل المستخدمة في تنفيذ المعاملات التجارية.</p>
+    <p>وقد أدى هذا التطور إلى ظهور <strong>التجارة الإلكترونية</strong> التي ساعدت الأفراد والشركات على بيع وشراء المنتجات والخدمات بسهولة دون الحاجة إلى التواجد في مكان واحد.</p>
+    <p>وتعتمد المتاجر الإلكترونية على مجموعة من التقنيات والأنظمة التي تساعدها على عرض المنتجات بصورة منظمة، وتوضيح أسعارها ومواصفاتها، واستقبال الطلبات من العملاء ومعالجتها حتى يتم توصيل المنتجات إليهم.</p>
+
+    <h2>عرض الموضوع</h2>
+
+    <div class="card">
+        <h3>مفهوم التجارة الإلكترونية</h3>
+        <p>هي عملية <b>بيع وشراء السلع والخدمات باستخدام الإنترنت</b> والوسائل الرقمية المختلفة، مثل المواقع الإلكترونية وتطبيقات الهواتف الذكية.</p>
+        <p>وتتيح التجارة الإلكترونية للعملاء تصفح المنتجات المناسبة ومقارنة الأسعار واختيار المنتجات المناسبة وإتمام عمليات الشراء إلكترونياً.</p>
+    </div>
+
+    <div class="card">
+        <h3>أهمية التجارة الإلكترونية</h3>
+        <p>1- تسهيل عمليات البيع والشراء عبر الإنترنت.</p>
+        <p>2- توفير الوقت والجهد للعملاء وأصحاب المتاجر.</p>
+        <p>3- إمكانية الوصول إلى العملاء في مناطق جغرافية مختلفة.</p>
+        <p>4- تسهيل عرض المنتجات ومقارنة الأسعار ومواصفاتها.</p>
+        <p>5- تحسين إدارة المبيعات والمخزون والطلبات.</p>
+    </div>
+
+    <div class="card">
+        <h3>كيفية عرض المنتجات في المتاجر الإلكترونية</h3>
+        <p><strong>1- الصفحة الرئيسية:</strong> تعد أول صفحة يتفاعل معها الزائر، وتحتوي على أقسام المتجر والعروض والمنتجات المميزة.</p>
+        <p><strong>2- تصنيف المنتجات:</strong> يقوم المتجر بتقسيم المنتجات إلى أقسام منظمة مثل الملابس الجاهزة والأدوات المنزلية.</p>
+        <p><strong>3- صفحة تفاصيل المنتج:</strong> تحتوي على صور واضحة للمنتج، والسعر، والألوان أو المقاسات المتاحة، والكمية المتوفرة، وخيارات الشحن والتوصيل.</p>
+    </div>
+
+    <div class="card">
+        <h3>كيفية استقبال الطلبات في المتاجر الإلكترونية</h3>
+        <p>1- اختيار المنتج: يتصفح العميل المتجر ويختار المنتج ويحدد الكمية والمواصفات.</p>
+        <p>2- إضافة المنتج إلى سلة المشتريات: الاحتفاظ بالمنتجات التي اختارها ومراجعتها.</p>
+        <p>3- إدخال بيانات العميل: ينتقل العميل إلى صفحة إتمام الشراء.</p>
+        <p>4- اختيار طريقة الدفع: يوفر المتجر وسائل مختلفة للدفع.</p>
+        <p>5- تأكيد الطلب: بعد مراجعة تفاصيل المنتجات والعنوان يؤكد العميل الطلب.</p>
+        <p>6- تجهيز الطلب وشحنه: بعد التأكيد على الطلب يتم تجهيزه وتعبئته.</p>
+    </div>
+
+    <div class="card">
+        <h3>دور تكنولوجيا المعلومات في التجارة الإلكترونية</h3>
+        <p><strong>1- واجهة المستخدم:</strong> هي الصفحات والأزرار التي يتعامل معها العميل عند تصفح المنتجات والشراء.</p>
+        <p><strong>2- قواعد البيانات:</strong> تستخدم لتخزين المنتجات والطلبات والبيانات لتشغيل المتجر.</p>
+        <p><strong>3- بوابات الدفع:</strong> تساعد على الدفع الإلكتروني من خلال خدمات الدفع.</p>
+    </div>
+
+    <div id="tableSection">
+        <h2>جدول مقارنة بين التجارة التقليدية والتجارة الإلكترونية</h2>
+        <table>
+            <tr>
+                <th>وجه المقارنة</th>
+                <th>التجارة التقليدية</th>
+                <th>التجارة الإلكترونية</th>
+            </tr>
+            <tr>
+                <td>مكان البيع</td>
+                <td>متجر حقيقي في مكان محدد</td>
+                <td>موقع أو تطبيق على الإنترنت</td>
+            </tr>
+            <tr>
+                <td>وقت العمل</td>
+                <td>ساعات محددة في اليوم</td>
+                <td>متاحة طوال اليوم 24 ساعة</td>
+            </tr>
+            <tr>
+                <td>الوصول للعملاء</td>
+                <td>عملاء قريبين فقط</td>
+                <td>عملاء من مناطق جغرافية مختلفة</td>
+            </tr>
+            <tr>
+                <td>طريقة الدفع</td>
+                <td>نقدي فقط غالباً</td>
+                <td>وسائل متعددة: بطاقات ودفع إلكتروني</td>
+            </tr>
+            <tr>
+                <td>عرض المنتجات</td>
+                <td>عرض مباشر على الرفوف</td>
+                <td>صور ومواصفات وأسعار على الصفحة</td>
+            </tr>
+        </table>
+    </div>
+
+    <h2>المراجع</h2>
+    <ul>
+        <li><a href="https://ar.wikipedia.org/wiki/تجارة_إلكترونية">ويكيبيديا - التجارة الإلكترونية</a></li>
+        <li><a href="https://www.amazon.eg">موقع أمازون مصر - مثال على متجر إلكتروني</a></li>
+        <li><a href="https://www.jumia.com.eg">موقع جوميا مصر - مثال على متجر إلكتروني</a></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">مرجع لغة HTML - موقع MDN</a></li>
+    </ul>
+
+    <footer>تم إعداد هذا الموقع بواسطة حنين محمد الحلو - Final Task</footer>
+</div>
+
+<script>
+    function showWelcome() {
+        var msg = document.getElementById("welcomeMsg");
+        msg.style.display = "block";
+        msg.innerHTML = "أهلاً بيك في موقعي ❤️ نورت صفحة التجارة الإلكترونية، أتمنى يعجبك الشغل!";
+        alert("أهلاً بيك في موقع التجارة الإلكترونية 👋");
+    }
+    function changeColor() {
+        var colors = ["#f0f2f5", "#fff3e0", "#e8f5e9", "#e3f2fd", "#fce4ec"];
+        var randomColor = colors[Math.floor(Math.random() * colors.length)];
+        document.body.style.backgroundColor = randomColor;
+    }
+    function toggleSection() {
+        var section = document.getElementById("tableSection");
+        if (section.style.display === "none") {
+            section.style.display = "block";
+        } else {
+            section.style.display = "none";
+        }
+    }
+</script>
+
+</body>
+  </html>
